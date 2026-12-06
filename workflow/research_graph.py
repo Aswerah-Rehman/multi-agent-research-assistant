@@ -86,3 +86,17 @@ def run_pipeline(topic: str) -> ResearchState:
         "attempts": 0,
     }
     return cast(ResearchState, app.invoke(initial))
+
+
+def stream_pipeline(topic: str):
+    app = build_graph()
+    initial = {
+        "topic": topic,
+        "papers": [],
+        "analyses": [],
+        "tried_queries": [],
+        "attempts": 0,
+    }
+    for event in app.stream(initial, stream_mode="updates"):
+        for node, update in event.items():
+            yield node, update
