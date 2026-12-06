@@ -1,15 +1,11 @@
-import json
+from agents.researcher import run_researcher
 
-from models.tools.paper_search import search_papers
+result = run_researcher("The role of deep learning in medical image registration")
 
-query = "deep learning medical image registration"
-papers = search_papers(query, max_results=10)
+print("Queries used:", result.queries, "\n")
+for p in result.papers:
+    print(f"{p.year} | {p.cited_by_count} cites | {p.title}")
+    print(f"   {p.url}")
 
-for p in papers:
-    print(f"{p.year} | {p.title}")
-    print(f"   {', '.join(p.authors[:3])}")
-    print(f"   {p.url}\n")
-
-with open("data/examples/results.json", "w") as f:
-    json.dump([p.model_dump() for p in papers], f, indent=2)
-print(f"Saved {len(papers)} papers to data/examples/results.json")
+with open("data/examples/research_result.json", "w") as f:
+    f.write(result.model_dump_json(indent=2))

@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class Paper(BaseModel):
@@ -10,3 +10,13 @@ class Paper(BaseModel):
     url: str | None = None
     cited_by_count: int = 0
     abstract: str | None = None
+
+
+class SearchPlan(BaseModel):
+    queries: list[str] = Field(min_length=1, max_length=5)
+
+
+class ResearchResult(BaseModel):
+    topic: str
+    queries: list[str]
+    papers: list[Paper]
