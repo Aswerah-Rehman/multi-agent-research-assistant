@@ -1,11 +1,19 @@
-from agents.researcher import run_researcher
+import json
 
-result = run_researcher("The role of deep learning in medical image registration")
+from agents.analyst import run_analyst
+from models.schemas import ResearchResult
 
-print("Queries used:", result.queries, "\n")
-for p in result.papers:
-    print(f"{p.year} | {p.cited_by_count} cites | {p.title}")
-    print(f"   {p.url}")
+with open("data/examples/research_result.json") as f:
+    research = ResearchResult.model_validate_json(f.read())
 
-with open("data/examples/research_result.json", "w") as f:
-    f.write(result.model_dump_json(indent=2))
+analyses = run_analyst(research.papers, max_papers=5)
+
+for a in analyses:
+    print(f"\n{a.title}")
+    print(f"  method:   {a.method}")
+    print(f"  findings: {a.key_findings}")
+    print(f"  quote verified: {a.quote_verified}")
+
+with open("data/examples/analysis.json", "w") as f:
+    json.dump([a.model_dump() for a in analyses], f, indent=2)
+print(f"\nAnalyzed {len(analyses)} papers")

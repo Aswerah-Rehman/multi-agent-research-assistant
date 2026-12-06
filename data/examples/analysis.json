@@ -1,0 +1,74 @@
+[
+  {
+    "openalex_id": "https://openalex.org/W3013056581",
+    "title": "Deep learning in medical image registration: a review",
+    "url": "https://doi.org/10.1088/1361-6560/ab843e",
+    "method": "The paper reviews and summarizes the latest developments, applications, and comparisons of deep learning-based medical image registration methods.",
+    "key_findings": [
+      "The methods were classified into seven categories according to their methods, functions, and popularity.",
+      "A detailed review highlighted important contributions and identified specific challenges.",
+      "A comprehensive comparison was provided among DL-based methods for lung and brain registration using benchmark datasets.",
+      "The statistics of all cited works were analyzed to reveal the popularity and future trend of DL-based medical image registration."
+    ],
+    "limitations": null,
+    "evidence_quote": "This paper presents a review of deep learning (DL)-based medical image registration methods.",
+    "quote_verified": true
+  },
+  {
+    "openalex_id": "https://openalex.org/W4327919044",
+    "title": "Explainable AI in medical imaging: An overview for clinical practitioners \u2013 Beyond saliency-based XAI approaches",
+    "url": "https://doi.org/10.1016/j.ejrad.2023.110786",
+    "method": "The article investigates the full potential of XAI methods in medical imaging by specifically focusing on techniques not relying on saliency and providing diversified examples.",
+    "key_findings": [
+      "AI in medical imaging aids tasks such as classification, segmentation, and registration.",
+      "The extended implementation of AI requires an extensive understanding of AI systems and their inner workings, potentials, and limitations.",
+      "Most explainability approaches in medical imaging incorporate saliency-based XAI methods.",
+      "Presented XAI methods are divided into Case-based explanations, textual explanations, and auxiliary explanations."
+    ],
+    "limitations": null,
+    "evidence_quote": "In contrast to that, in this article we would like to investigate the full potential of XAI methods in the field of medical imaging by specifically focusing on XAI techniques not relying on saliency, and providing diversified examples.",
+    "quote_verified": true
+  },
+  {
+    "openalex_id": "https://openalex.org/W3113028252",
+    "title": "Deep learning in medical image registration",
+    "url": "https://doi.org/10.1088/2516-1091/abd37c",
+    "method": "The approach used is a comprehensive review of the current state-of-the-art algorithms in deep learning-based medical image registration.",
+    "key_findings": [
+      "Discussion of all deep learning-based medical image registration papers published since 2013 with significant methodological and/or functional contributions to the field.",
+      "Analysis of the development and evolution of deep learning-based image registration methods, summarizing current trends and challenges.",
+      "Overview of unmet clinical needs and potential directions for future research in deep learning-based medical image registration."
+    ],
+    "limitations": null,
+    "evidence_quote": "This review is aimed at understanding the clinical applications and challenges that drove this innovation, analysing the functionality and limitations of existing approaches, and at providing insights to open challenges and as yet unmet clinical needs that could shape future research directions.",
+    "quote_verified": true
+  },
+  {
+    "openalex_id": "https://openalex.org/W4387212994",
+    "title": "CTransCNN: Combining transformer and CNN in multilabel medical image classification",
+    "url": "https://doi.org/10.1016/j.knosys.2023.111030",
+    "method": "A novel hybrid deep learning model called CTransCNN is proposed to address issues in multilabel medical image classification.",
+    "key_findings": [
+      "The framework developed exhibits strong competitiveness compared to previous research.",
+      "Its robust generalization ability makes it applicable to other medical multilabel image classification tasks."
+    ],
+    "limitations": "The limitations include insufficient statistical dependency in CNNs, data imbalance, and the lack of direct interaction and information exchange between the CNN and transformer components.",
+    "evidence_quote": "The experimental results demonstrate that the framework we have developed exhibits strong competitiveness compared to previous research.",
+    "quote_verified": true
+  },
+  {
+    "openalex_id": "https://openalex.org/W4409394315",
+    "title": "Explainable AI for lung cancer detection via a custom CNN on CT images",
+    "url": "https://doi.org/10.1038/s41598-025-97645-5",
+    "method": "We propose a custom convolutional neural network (CNN) combined with explainable AI (XAI) techniques, particularly gradient-weighted class activation mapping (Grad-CAM).",
+    "key_findings": [
+      "Our model trained on a comprehensive dataset of CT images achieved an overall accuracy of 93.06%.",
+      "This performance demonstrates the model's robustness in detecting even subtle malignancies, with strong precision, recall, and F1-scores across all cancer types.",
+      "Our approach incorporates clinically validated interpretability features to ensure alignment with medical diagnostics.",
+      "Including interpretable Grad-CAM visualizations ensures reliability and transparency, aiding clinicians in understanding the model's predictions."
+    ],
+    "limitations": null,
+    "evidence_quote": "Our model trained on a comprehensive dataset of CT images achieved an overall accuracy of 93.06%.",
+    "quote_verified": true
+  }
+]
