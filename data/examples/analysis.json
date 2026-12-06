@@ -1,74 +1,102 @@
 [
   {
+    "openalex_id": "https://openalex.org/W4311708135",
+    "title": "A review of deep learning-based deformable medical image registration",
+    "url": "https://doi.org/10.3389/fonc.2022.1047215",
+    "method": "The approach used is a comprehensive survey classifying deep learning-based deformable medical image registration methods into five categories.",
+    "key_findings": [
+      "Recent progress in the field of deep learning has significantly advanced the performance of medical image registration.",
+      "Deep learning-based deformable methods are classified into five categories: Deep Iterative Methods, Supervised Methods, Unsupervised Methods, Weakly Supervised Methods, and Latest Methods.",
+      "A detailed review of each category is provided with discussions about contributions, tasks, and inadequacies.",
+      "Statistical analysis is provided for selected papers based on image modality, region of interest (ROI), evaluation metrics, and method categories."
+    ],
+    "limitations": null,
+    "evidence_quote": "Recent progress in the field of deep learning has significantly advanced the performance of medical image registration.",
+    "quote_verified": true,
+    "relevant": true,
+    "relevance_reason": "The abstract directly reviews methods concerning deep learning in deformable medical image registration."
+  },
+  {
+    "openalex_id": "https://openalex.org/W4404064863",
+    "title": "UltiStacker.AI\u2122: fast, accurate, robust, and scalable AI-based multimodal same slide image co-registration used in a clinical research study",
+    "url": "https://doi.org/10.1136/jitc-2024-sitc2024.1248",
+    "method": "UltiStacker.AI\u2122 uses state-of-the-art deep-learning models including semantic segmentation, transformers, and generative adversarial networks for multiplex IF image fusion and spatial image analysis.",
+    "key_findings": [
+      "UltiStacker.AI\u2122 co-registers multiple scans of the same slide with sub-cellular accuracy.",
+      "It can routinely achieve whole slide, subcellular co-registration accurate to 1\u03bcm or less.",
+      "The system can co-register hundreds of similar slides in parallel for higher throughput.",
+      "UltiStacker.AI\u2122 provides a powerful tool for advancing TME research and supporting clinical studies."
+    ],
+    "limitations": "Co-registering multiple scans with sub-cellular accuracy can be challenging due to scanning artifacts, and large slide sizes/high channel counts complicate high-throughput processing.",
+    "evidence_quote": "UltiStacker.AI\u2122 can routinely achieve whole slide, subcellular co-registration accurate to 1\u03bcm or less, with no user interaction or parameter tuning.",
+    "quote_verified": true,
+    "relevant": true,
+    "relevance_reason": "The paper directly describes the application of deep learning models for image registration, which matches the research topic."
+  },
+  {
     "openalex_id": "https://openalex.org/W3013056581",
     "title": "Deep learning in medical image registration: a review",
     "url": "https://doi.org/10.1088/1361-6560/ab843e",
-    "method": "The paper reviews and summarizes the latest developments, applications, and comparisons of deep learning-based medical image registration methods.",
+    "method": "The approach used is a review and classification of deep learning-based medical image registration methods.",
     "key_findings": [
-      "The methods were classified into seven categories according to their methods, functions, and popularity.",
+      "Summarized the latest developments and applications of DL-based registration methods in the medical field.",
+      "Methods were classified into seven categories according to their methods, functions, and popularity.",
       "A detailed review highlighted important contributions and identified specific challenges.",
-      "A comprehensive comparison was provided among DL-based methods for lung and brain registration using benchmark datasets.",
-      "The statistics of all cited works were analyzed to reveal the popularity and future trend of DL-based medical image registration."
+      "A comprehensive comparison was provided among DL-based methods for lung and brain registration using benchmark datasets."
     ],
     "limitations": null,
     "evidence_quote": "This paper presents a review of deep learning (DL)-based medical image registration methods.",
-    "quote_verified": true
+    "quote_verified": true,
+    "relevant": true,
+    "relevance_reason": "The paper directly reviews and classifies deep learning methods specific to medical image registration."
+  },
+  {
+    "openalex_id": "https://openalex.org/W2963126915",
+    "title": "Medical Text Classification using Convolutional Neural Networks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28423791",
+    "method": "We present an approach to automatically classify clinical text at a sentence level using deep convolutional neural networks to represent complex features.",
+    "key_findings": [
+      "The approach is designed to automatically classify clinical text at a sentence level.",
+      "Deep convolutional neural networks are used to represent complex features.",
+      "The method outperforms several approaches widely used in natural language processing tasks by about 15%."
+    ],
+    "limitations": null,
+    "evidence_quote": "We present an approach to automatically classify clinical text at a sentence level.",
+    "quote_verified": true,
+    "relevant": false,
+    "relevance_reason": "The paper focuses on text classification and does not address medical image registration."
   },
   {
     "openalex_id": "https://openalex.org/W4327919044",
     "title": "Explainable AI in medical imaging: An overview for clinical practitioners \u2013 Beyond saliency-based XAI approaches",
     "url": "https://doi.org/10.1016/j.ejrad.2023.110786",
-    "method": "The article investigates the full potential of XAI methods in medical imaging by specifically focusing on techniques not relying on saliency and providing diversified examples.",
+    "method": "The article investigates explainable AI (XAI) techniques in medical imaging that do not rely on saliency, categorizing them into case-based explanations, textual explanations, and auxiliary explanations.",
     "key_findings": [
-      "AI in medical imaging aids tasks such as classification, segmentation, and registration.",
-      "The extended implementation of AI requires an extensive understanding of AI systems and their inner workings, potentials, and limitations.",
-      "Most explainability approaches in medical imaging incorporate saliency-based XAI methods.",
-      "Presented XAI methods are divided into Case-based explanations, textual explanations, and auxiliary explanations."
+      "AI implementation in medical imaging assists tasks such as classification, segmentation, and registration.",
+      "There is a need for an extensive understanding of AI systems' potentials and limitations.",
+      "The research focuses on XAI techniques that do not rely on saliency.",
+      "XAI methods are divided by their output representation into case-based explanations, textual explanations, and auxiliary explanations."
     ],
     "limitations": null,
-    "evidence_quote": "In contrast to that, in this article we would like to investigate the full potential of XAI methods in the field of medical imaging by specifically focusing on XAI techniques not relying on saliency, and providing diversified examples.",
-    "quote_verified": true
+    "evidence_quote": "Presented XAI methods are divided by a method's output representation into the following categories: Case-based explanations, textual explanations, and auxiliary explanations.",
+    "quote_verified": true,
+    "relevant": false,
+    "relevance_reason": "The abstract focuses on XAI methods in general medical imaging rather than specifically the role of deep learning in image registration."
   },
   {
     "openalex_id": "https://openalex.org/W3113028252",
     "title": "Deep learning in medical image registration",
     "url": "https://doi.org/10.1088/2516-1091/abd37c",
-    "method": "The approach used is a comprehensive review of the current state-of-the-art algorithms in deep learning-based medical image registration.",
+    "method": "This review aims to discuss deep learning-based medical image registration papers, analyze their development, and overview unmet clinical needs.",
     "key_findings": [
-      "Discussion of all deep learning-based medical image registration papers published since 2013 with significant methodological and/or functional contributions to the field.",
+      "Discussion of all deep learning-based medical image registration papers published since 2013 with significant contributions.",
       "Analysis of the development and evolution of deep learning-based image registration methods, summarizing current trends and challenges.",
       "Overview of unmet clinical needs and potential directions for future research in deep learning-based medical image registration."
     ],
     "limitations": null,
-    "evidence_quote": "This review is aimed at understanding the clinical applications and challenges that drove this innovation, analysing the functionality and limitations of existing approaches, and at providing insights to open challenges and as yet unmet clinical needs that could shape future research directions.",
-    "quote_verified": true
-  },
-  {
-    "openalex_id": "https://openalex.org/W4387212994",
-    "title": "CTransCNN: Combining transformer and CNN in multilabel medical image classification",
-    "url": "https://doi.org/10.1016/j.knosys.2023.111030",
-    "method": "A novel hybrid deep learning model called CTransCNN is proposed to address issues in multilabel medical image classification.",
-    "key_findings": [
-      "The framework developed exhibits strong competitiveness compared to previous research.",
-      "Its robust generalization ability makes it applicable to other medical multilabel image classification tasks."
-    ],
-    "limitations": "The limitations include insufficient statistical dependency in CNNs, data imbalance, and the lack of direct interaction and information exchange between the CNN and transformer components.",
-    "evidence_quote": "The experimental results demonstrate that the framework we have developed exhibits strong competitiveness compared to previous research.",
-    "quote_verified": true
-  },
-  {
-    "openalex_id": "https://openalex.org/W4409394315",
-    "title": "Explainable AI for lung cancer detection via a custom CNN on CT images",
-    "url": "https://doi.org/10.1038/s41598-025-97645-5",
-    "method": "We propose a custom convolutional neural network (CNN) combined with explainable AI (XAI) techniques, particularly gradient-weighted class activation mapping (Grad-CAM).",
-    "key_findings": [
-      "Our model trained on a comprehensive dataset of CT images achieved an overall accuracy of 93.06%.",
-      "This performance demonstrates the model's robustness in detecting even subtle malignancies, with strong precision, recall, and F1-scores across all cancer types.",
-      "Our approach incorporates clinically validated interpretability features to ensure alignment with medical diagnostics.",
-      "Including interpretable Grad-CAM visualizations ensures reliability and transparency, aiding clinicians in understanding the model's predictions."
-    ],
-    "limitations": null,
-    "evidence_quote": "Our model trained on a comprehensive dataset of CT images achieved an overall accuracy of 93.06%.",
-    "quote_verified": true
+    "evidence_quote": "To this end, the main contributions of this paper are: (a) discussion of all deep learning-based medical image registration papers published since 2013 with significant methodological and/or functional contributions to the field; (b) analysis of the development and evolution of deep learning-based image registration methods, summarising the current trends and challenges in the domain; and (c) overview of unmet clinical needs and potential directions for future research in deep learning-based medical image registration.",
+    "quote_verified": true,
+    "relevant": true,
+    "relevance_reason": "The paper provides a comprehensive review of the state-of-the-art, challenges, and future directions in deep learning medical image registration."
   }
 ]

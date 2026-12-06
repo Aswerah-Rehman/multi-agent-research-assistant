@@ -2,10 +2,25 @@
   "topic": "The role of deep learning in medical image registration",
   "queries": [
     "deep learning medical image registration",
-    "CNN medical image alignment",
-    "AI based image registration performance"
+    "convolutional neural networks medical alignment",
+    "AI-based image registration clinical studies"
   ],
   "papers": [
+    {
+      "openalex_id": "https://openalex.org/W4311708135",
+      "title": "A review of deep learning-based deformable medical image registration",
+      "authors": [
+        "Jing Zou",
+        "Bingchen Gao",
+        "Youyi Song",
+        "Jing Qin"
+      ],
+      "year": 2022,
+      "doi": "https://doi.org/10.3389/fonc.2022.1047215",
+      "url": "https://doi.org/10.3389/fonc.2022.1047215",
+      "cited_by_count": 131,
+      "abstract": "The alignment of images through deformable image registration is vital to clinical applications (e.g., atlas creation, image fusion, and tumor targeting in image-guided navigation systems) and is still a challenging problem. Recent progress in the field of deep learning has significantly advanced the performance of medical image registration. In this review, we present a comprehensive survey on deep learning-based deformable medical image registration methods. These methods are classified into five categories: Deep Iterative Methods, Supervised Methods, Unsupervised Methods, Weakly Supervised Methods, and Latest Methods. A detailed review of each category is provided with discussions about contributions, tasks, and inadequacies. We also provide statistical analysis for the selected papers from the point of view of image modality, the region of interest (ROI), evaluation metrics, and method categories. In addition, we summarize 33 publicly available datasets that are used for benchmarking the registration algorithms. Finally, the remaining challenges, future directions, and potential trends are discussed in our review."
+    },
     {
       "openalex_id": "https://openalex.org/W2918257301",
       "title": "Deep learning in medical image registration: a survey",
@@ -19,6 +34,45 @@
       "url": "https://doi.org/10.1007/s00138-020-01060-x",
       "cited_by_count": 865,
       "abstract": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W2962949934",
+      "title": "Recent advances in convolutional neural networks",
+      "authors": [
+        "Jiuxiang Gu",
+        "Zhenhua Wang",
+        "Jason Kuen",
+        "Lianyang Ma",
+        "Amir Shahroudy",
+        "Bing Shuai",
+        "Ting Liu",
+        "Xingxing Wang",
+        "Gang Wang",
+        "Jianfei Cai",
+        "Tsuhan Chen"
+      ],
+      "year": 2017,
+      "doi": "https://doi.org/10.1016/j.patcog.2017.10.013",
+      "url": "https://doi.org/10.1016/j.patcog.2017.10.013",
+      "cited_by_count": 7839,
+      "abstract": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4404064863",
+      "title": "UltiStacker.AI™: fast, accurate, robust, and scalable AI-based multimodal same slide image co-registration used in a clinical research study",
+      "authors": [
+        "Douglas E. Wood",
+        "Rubén Cárdenes",
+        "Michael J. Downing",
+        "Martin Schulze",
+        "Scott R Daigle",
+        "Lorenz Rognoni"
+      ],
+      "year": 2024,
+      "doi": "https://doi.org/10.1136/jitc-2024-sitc2024.1248",
+      "url": "https://doi.org/10.1136/jitc-2024-sitc2024.1248",
+      "cited_by_count": 0,
+      "abstract": "Background Multiplexed immunofluorescence (mIF) imaging is a powerful method to improve our understanding of the complex tumor microenvironment (TME). Ultivue’s InSituPlex® mIF assays enable robust biomarker detection of whole slide specimens and are sensitive to a high dynamic range of biomarker expression. InSituPlex® also allows for following mIF imaging with a terminal H&E stain of the same slide, bridging mIF with classical pathology. However, co-registering multiple scans of the same slide with the sub-cellular accuracy necessary for accurate phenotyping can be challenging, especially in the presence of scanning artifacts, e.g. tissue damage, poor focus, dust. Additionally, the large size of whole-slide scans and the high number of channels can complicate high-throughput processing. Methods Here, we introduce UltiStacker.AI™, part of Ultivue’s STARVUE™ cloud-based platform for multiplex IF image fusion and spatial image analysis at scale. UltiStacker.AI™ co-registers multiple scans of the same slide with sub-cellular accuracy and uses state-of-the-art deep-learning models for several steps of its algorithm including: semantic segmentation for tissue region detection, transformers for key point matching to estimate a global affine transformation between imaging rounds, and generative adversarial networks to predict the DAPI channel appearance of an H&E brightfield to enable IF and H&E image fusion. UltiStacker.AI™ can routinely achieve whole slide, subcellular co-registration accurate to 1μm or less, with no user interaction or parameter tuning. Results We demonstrate UltiStacker.AI’s capabilities in a clinical research study examining the effect of a therapeutic on tumor immune cell populations in pre- and post-treatment biopsies. In this study, UltiStacker.AI™ was used to co-register 30 slides for a 12-plex mIF panel (3 rounds of 5 channel InSituPlex imaging) followed by a terminal H&E. All samples were co-registered to better than 1μm over all tissue areas with good sample integrity. Processing time ranged from 11 to 467 min depending mostly on the area of tissue on each slide. But because these 30 slides were processed completely in parallel, the throughput in this example project was approximately 17 slides per hour. And because UltiStacker.AI™ runs in the STARVUE™ AWS SageMaker Processing environment, it can co-register hundreds of similar slides in parallel for even higher throughput. Conclusions Our results illustrate the potential of UltiStacker.AI™ to streamline the analysis of multiplex IF and H&E images, providing a powerful tool for advancing TME research and supporting clinical studies."
     },
     {
       "openalex_id": "https://openalex.org/W3013056581",
@@ -36,6 +90,21 @@
       "url": "https://doi.org/10.1088/1361-6560/ab843e",
       "cited_by_count": 812,
       "abstract": "This paper presents a review of deep learning (DL)-based medical image registration methods. We summarized the latest developments and applications of DL-based registration methods in the medical field. These methods were classified into seven categories according to their methods, functions and popularity. A detailed review of each category was presented, highlighting important contributions and identifying specific challenges. A short assessment was presented following the detailed review of each category to summarize its achievements and future potential. We provided a comprehensive comparison among DL-based methods for lung and brain registration using benchmark datasets. Lastly, we analyzed the statistics of all the cited works from various aspects, revealing the popularity and future trend of DL-based medical image registration."
+    },
+    {
+      "openalex_id": "https://openalex.org/W2963126915",
+      "title": "Medical Text Classification using Convolutional Neural Networks",
+      "authors": [
+        "Mark M. Hughes",
+        "Irene Li",
+        "Spyros Kotoulas",
+        "Toyotaro Suzumura"
+      ],
+      "year": 2017,
+      "doi": "https://doi.org/10.48550/arxiv.1704.06841",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28423791",
+      "cited_by_count": 225,
+      "abstract": "We present an approach to automatically classify clinical text at a sentence level. We are using deep convolutional neural networks to represent complex features. We train the network on a dataset providing a broad categorization of health information. Through a detailed evaluation, we demonstrate that our method outperforms several approaches widely used in natural language processing tasks by about 15%."
     },
     {
       "openalex_id": "https://openalex.org/W4327919044",
@@ -56,25 +125,6 @@
       "abstract": "Driven by recent advances in Artificial Intelligence (AI) and Computer Vision (CV), the implementation of AI systems in the medical domain increased correspondingly. This is especially true for the domain of medical imaging, in which the incorporation of AI aids several imaging-based tasks such as classification, segmentation, and registration. Moreover, AI reshapes medical research and contributes to the development of personalized clinical care. Consequently, alongside its extended implementation arises the need for an extensive understanding of AI systems and their inner workings, potentials, and limitations which the field of eXplainable AI (XAI) aims at. Because medical imaging is mainly associated with visual tasks, most explainability approaches incorporate saliency-based XAI methods. In contrast to that, in this article we would like to investigate the full potential of XAI methods in the field of medical imaging by specifically focusing on XAI techniques not relying on saliency, and providing diversified examples. We dedicate our investigation to a broad audience, but particularly healthcare professionals. Moreover, this work aims at establishing a common ground for cross-disciplinary understanding and exchange across disciplines between Deep Learning (DL) builders and healthcare professionals, which is why we aimed for a non-technical overview. Presented XAI methods are divided by a method's output representation into the following categories: Case-based explanations, textual explanations, and auxiliary explanations."
     },
     {
-      "openalex_id": "https://openalex.org/W4404212754",
-      "title": "A survey on deep learning in medical image registration: New technologies, uncertainty, evaluation metrics, and beyond",
-      "authors": [
-        "Junyu Chen",
-        "Yihao Liu",
-        "Shuwen Wei",
-        "Zhangxing Bian",
-        "Shalini Subramanian",
-        "Aaron Carass",
-        "Jerry L. Prince",
-        "Yong Du"
-      ],
-      "year": 2024,
-      "doi": "https://doi.org/10.1016/j.media.2024.103385",
-      "url": "https://doi.org/10.1016/j.media.2024.103385",
-      "cited_by_count": 286,
-      "abstract": null
-    },
-    {
       "openalex_id": "https://openalex.org/W3113028252",
       "title": "Deep learning in medical image registration",
       "authors": [
@@ -90,91 +140,31 @@
       "abstract": "Image registration is a fundamental task in multiple medical image analysis applications. With the advent of deep learning, there have been significant advances in algorithmic performance for various computer vision tasks in recent years, including medical image registration. The last couple of years have seen a dramatic increase in the development of deep learning-based medical image registration algorithms. Consequently, a comprehensive review of the current state-of-the-art algorithms in the field is timely, and necessary. This review is aimed at understanding the clinical applications and challenges that drove this innovation, analysing the functionality and limitations of existing approaches, and at providing insights to open challenges and as yet unmet clinical needs that could shape future research directions. To this end, the main contributions of this paper are: (a) discussion of all deep learning-based medical image registration papers published since 2013 with significant methodological and/or functional contributions to the field; (b) analysis of the development and evolution of deep learning-based image registration methods, summarising the current trends and challenges in the domain; and (c) overview of unmet clinical needs and potential directions for future research in deep learning-based medical image registration."
     },
     {
-      "openalex_id": "https://openalex.org/W4387212994",
-      "title": "CTransCNN: Combining transformer and CNN in multilabel medical image classification",
+      "openalex_id": "https://openalex.org/W2963039693",
+      "title": "How convolutional neural networks see the world --- A survey of convolutional neural network visualization methods",
       "authors": [
-        "Xin Wu",
-        "Yue Feng",
-        "Hong Li Xu",
-        "Zhuosheng Lin",
-        "Tao Chen",
-        "Shengke Li",
-        "Shihan Qiu",
-        "Qichao Liu",
-        "Yuangang Ma",
-        "Shuangsheng Zhang"
+        "Zhuwei Qin",
+        "Fuxun Yu",
+        "Chenchen Liu",
+        "Xiang Chen"
       ],
-      "year": 2023,
-      "doi": "https://doi.org/10.1016/j.knosys.2023.111030",
-      "url": "https://doi.org/10.1016/j.knosys.2023.111030",
-      "cited_by_count": 161,
-      "abstract": "Multilabel image classification aims to assign images to multiple possible labels. In this task, each image may be associated with multiple labels, making it more challenging than the single-label classification problems. For instance, convolutional neural networks (CNNs) have not met the performance requirement in utilizing statistical dependencies between labels in this study. Additionally, data imbalance is a common problem in machine learning that needs to be considered for multilabel medical image classification. Furthermore, the concatenation of a CNN and a transformer suffers from the disadvantage of lacking direct interaction and information exchange between the two models. To address these issues, we propose a novel hybrid deep learning model called CTransCNN. This model comprises three main components in both the CNN and transformer branches: a multilabel multihead attention enhanced feature module (MMAEF), a multibranch residual module (MBR), and an information interaction module (IIM). The MMAEF enables the exploration of implicit correlations between labels, the MBR facilitates model optimization, and the IIM enhances feature transmission and increases nonlinearity between the two branches to help accomplish the multilabel medical image classification task. We evaluated our approach using publicly available datasets, namely the ChestX-ray11 and NIH ChestX-ray14, along with our self-constructed traditional Chinese medicine tongue dataset (TCMTD). Extensive multilabel image classification experiments were conducted comparing our approach with excellent methods. The experimental results demonstrate that the framework we have developed exhibits strong competitiveness compared to previous research. Its robust generalization ability makes it applicable to other medical multilabel image classification tasks."
+      "year": 2018,
+      "doi": "https://doi.org/10.3934/mfc.2018008",
+      "url": "https://doi.org/10.3934/mfc.2018008",
+      "cited_by_count": 311,
+      "abstract": "Nowadays, the Convolutional Neural Networks (CNNs) have achieved impressive performance on many computer vision related tasks, such as object detection, image recognition, image retrieval, etc. These achievements benefit from the CNNs' outstanding capability to learn the input features with deep layers of neuron structures and iterative training process. However, these learned features are hard to identify and interpret from a human vision perspective, causing a lack of understanding of the CNNs' internal working mechanism. To improve the CNN interpretability, the CNN visualization is well utilized as a qualitative analysis method, which translates the internal features into visually perceptible patterns. And many CNN visualization works have been proposed in the literature to interpret the CNN in perspectives of network structure, operation, and semantic concept. In this paper, we expect to provide a comprehensive survey of several representative CNN visualization methods, including Activation Maximization, Network Inversion, Deconvolutional Neural Networks (DeconvNet), and Network Dissection based visualization. These methods are presented in terms of motivations, algorithms, and experiment results. Based on these visualization methods, we also discuss their practical applications to demonstrate the significance of the CNN interpretability in areas of network design, optimization, security enhancement, etc."
     },
     {
-      "openalex_id": "https://openalex.org/W4409394315",
-      "title": "Explainable AI for lung cancer detection via a custom CNN on CT images",
+      "openalex_id": "https://openalex.org/W7090409113",
+      "title": "Architectural and Regularization Components in Deep Learning Medical Image Registration: Systematic Ablation Study",
       "authors": [
-        "Mohamed Adel Hammad",
-        "Mohammed A. ELAffendi",
-        "Ahmed A. Abd El‐Latif",
-        "Abdelhamied A. Ateya",
-        "Gauhar Ali",
-        "Paweł Pławiak"
+        "Nabira Rashid"
       ],
       "year": 2025,
-      "doi": "https://doi.org/10.1038/s41598-025-97645-5",
-      "url": "https://doi.org/10.1038/s41598-025-97645-5",
-      "cited_by_count": 136,
-      "abstract": "Lung cancer, which claims 1.8 million lives annually, is still one of the leading causes of cancer-related deaths globally. Patients with lung cancer frequently have a bad prognosis because of late-stage detection, which severely limits treatment options and decreases survival rates. Early detection is essential for better outcomes, but traditional CT image analysis is time-consuming, prone to error, and relies on subjective judgments. To overcome these issues, we propose a custom convolutional neural network (CNN) combined with explainable AI (XAI) techniques, particularly gradient-weighted class activation mapping (Grad-CAM). This approach is intended to reliably classify lung cancer into squamous cell carcinoma, large cell carcinoma, or adenocarcinoma. Unlike conventional methods, our approach not only achieves highly accurate classification of lung cancer subtypes but also incorporates clinically validated interpretability features to ensure alignment with medical diagnostics. Our model trained on a comprehensive dataset of CT images achieved an overall accuracy of 93.06%. This performance demonstrates the model's robustness in detecting even subtle malignancies, with strong precision, recall, and F1-scores across all cancer types. Including interpretable Grad-CAM visualizations ensures reliability and transparency, aiding clinicians in understanding the model's predictions. This innovative method demonstrates the potential to revolutionize early lung cancer detection and improve patient survival rates by combining state-of-the-art accuracy with explainability tailored for clinical application."
-    },
-    {
-      "openalex_id": "https://openalex.org/W4311708135",
-      "title": "A review of deep learning-based deformable medical image registration",
-      "authors": [
-        "Jing Zou",
-        "Bingchen Gao",
-        "Youyi Song",
-        "Jing Qin"
-      ],
-      "year": 2022,
-      "doi": "https://doi.org/10.3389/fonc.2022.1047215",
-      "url": "https://doi.org/10.3389/fonc.2022.1047215",
-      "cited_by_count": 131,
-      "abstract": "The alignment of images through deformable image registration is vital to clinical applications (e.g., atlas creation, image fusion, and tumor targeting in image-guided navigation systems) and is still a challenging problem. Recent progress in the field of deep learning has significantly advanced the performance of medical image registration. In this review, we present a comprehensive survey on deep learning-based deformable medical image registration methods. These methods are classified into five categories: Deep Iterative Methods, Supervised Methods, Unsupervised Methods, Weakly Supervised Methods, and Latest Methods. A detailed review of each category is provided with discussions about contributions, tasks, and inadequacies. We also provide statistical analysis for the selected papers from the point of view of image modality, the region of interest (ROI), evaluation metrics, and method categories. In addition, we summarize 33 publicly available datasets that are used for benchmarking the registration algorithms. Finally, the remaining challenges, future directions, and potential trends are discussed in our review."
-    },
-    {
-      "openalex_id": "https://openalex.org/W3186742534",
-      "title": "A review of deep learning-based three-dimensional medical image registration methods",
-      "authors": [
-        "Haonan Xiao",
-        "Xinzhi Teng",
-        "Chenyang Liu",
-        "Li Tian",
-        "Ge Ren",
-        "Ruijie Yang",
-        "Dinggang G. Shen",
-        "Jing Cai"
-      ],
-      "year": 2021,
-      "doi": "https://doi.org/10.21037/qims-21-175",
-      "url": "https://doi.org/10.21037/qims-21-175",
-      "cited_by_count": 88,
-      "abstract": "Medical image registration is a vital component of many medical procedures, such as image-guided radiotherapy (IGRT), as it allows for more accurate dose-delivery and better management of side effects. Recently, the successful implementation of deep learning (DL) in various fields has prompted many research groups to apply DL to three-dimensional (3D) medical image registration. Several of these efforts have led to promising results. This review summarized the progress made in DL-based 3D image registration over the past 5 years and identify existing challenges and potential avenues for further research. The collected studies were statistically analyzed based on the region of interest (ROI), image modality, supervision method, and registration evaluation metrics. The studies were classified into three categories: deep iterative registration, supervised registration, and unsupervised registration. The studies are thoroughly reviewed and their unique contributions are highlighted. A summary is presented following a review of each category of study, discussing its advantages, challenges, and trends. Finally, the common challenges for all categories are discussed, and potential future research topics are identified."
-    },
-    {
-      "openalex_id": "https://openalex.org/W3167656397",
-      "title": "Multimodal Medical Supervised Image Fusion Method by CNN",
-      "authors": [
-        "Yi Li",
-        "Junli Zhao",
-        "Zhihan Lv",
-        "Zhenkuan Pan"
-      ],
-      "year": 2021,
-      "doi": "https://doi.org/10.3389/fnins.2021.638976",
-      "url": "https://doi.org/10.3389/fnins.2021.638976",
-      "cited_by_count": 78,
-      "abstract": "This article proposes a multimode medical image fusion with CNN and supervised learning, in order to solve the problem of practical medical diagnosis. It can implement different types of multimodal medical image fusion problems in batch processing mode and can effectively overcome the problem that traditional fusion problems that can only be solved by single and single image fusion. To a certain extent, it greatly improves the fusion effect, image detail clarity, and time efficiency in a new method. The experimental results indicate that the proposed method exhibits state-of-the-art fusion performance in terms of visual quality and a variety of quantitative evaluation criteria. Its medical diagnostic background is wide."
+      "doi": "https://doi.org/10.48550/arxiv.2609.05484",
+      "url": "https://arxiv.org/abs/2609.05484",
+      "cited_by_count": 0,
+      "abstract": "Deep learning registration methods routinely stack two kinds of enhancement on a base network: architectural additions such as affine pre-alignment stages, and training-objective additions such as regularization losses. Papers tend to adopt both at once, so it is unclear which is doing the work. I ran a controlled ablation to separate them. Using the OASIS brain MRI dataset (394 training subjects, 20 test subjects), I trained four variants of the same registration pipeline: a baseline 3D U-Net with basic similarity losses, the same U-Net with a full regularization suite, an affine-plus-deformable architecture with basic losses, and the affine architecture with the full suite. I evaluated registration accuracy (MSE, NCC, SSIM), deformation quality (Jacobian determinant preservation, displacement statistics, an anatomical plausibility score), and computational cost. Regularization alone accounted for most of the gain: a 21.3% relative gain on the MSE-improvement metric (1.78% to 2.16%, P<.001) and a 21.8% relative gain in NCC improvement, while cutting maximum deformation from 53.1 to 0.51 units, a 99.0% reduction, at essentially no computational cost (-0.06% inference time). The combined model produced the largest accuracy gain, 25.8% (1.78% to 2.24%), and raised anatomical plausibility from 0.596 to 0.930, at a moderate +9.8% inference-time cost. Gradient correlation rose from 0.742 at baseline to 0.980 for the fully enhanced model. All enhanced variants reached sub-voxel accuracy under plausible deformation constraints. Regularization losses are the primary driver in this setting, delivering the accuracy gains and almost all of the deformation control for free at inference time, while the affine architecture adds a smaller complementary benefit at acceptable cost. The 99% reduction in unrealistic deformations addresses a known barrier to clinical deployment."
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "source_checks": [
+    {
+      "openalex_id": "https://openalex.org/W4311708135",
+      "title": "A review of deep learning-based deformable medical image registration",
+      "year": 2022,
+      "cited_by_count": 131,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W4404064863",
+      "title": "UltiStacker.AI™: fast, accurate, robust, and scalable AI-based multimodal same slide image co-registration used in a clinical research study",
+      "year": 2024,
+      "cited_by_count": 0,
+      "usable": true,
+      "issues": [
+        "low citation count (<5)"
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W3013056581",
+      "title": "Deep learning in medical image registration: a review",
+      "year": 2020,
+      "cited_by_count": 812,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W2963126915",
+      "title": "Medical Text Classification using Convolutional Neural Networks",
+      "year": 2017,
+      "cited_by_count": 225,
+      "usable": false,
+      "issues": [
+        "not relevant: The paper focuses on text classification and does not address medical image registration."
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4327919044",
+      "title": "Explainable AI in medical imaging: An overview for clinical practitioners – Beyond saliency-based XAI approaches",
+      "year": 2023,
+      "cited_by_count": 363,
+      "usable": false,
+      "issues": [
+        "not relevant: The abstract focuses on XAI methods in general medical imaging rather than specifically the role of deep learning in image registration."
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W3113028252",
+      "title": "Deep learning in medical image registration",
+      "year": 2020,
+      "cited_by_count": 173,
+      "usable": true,
+      "issues": []
+    }
+  ],
+  "usable_ids": [
+    "https://openalex.org/W4311708135",
+    "https://openalex.org/W4404064863",
+    "https://openalex.org/W3013056581",
+    "https://openalex.org/W3113028252"
+  ],
+  "common_themes": [
+    "The advancement and progress of deep learning in medical image registration.",
+    "The classification and categorization of deep learning-based registration methods.",
+    "Analysis of the contributions, trends, and challenges in the field.",
+    "The overview of unmet clinical needs and future research directions."
+  ],
+  "research_gaps": [
+    "The specific technical challenges inherent in high-throughput processing (e.g., large slide sizes or high channel counts) when co-registering multiple scans are not explicitly detailed as general limitations.",
+    "Specific, detailed breakdown of the inadequacies mentioned within the classification categories (e.g., detailed discussions of inadequacies per category)."
+  ],
+  "contradictions": []
+}
