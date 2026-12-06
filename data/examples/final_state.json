@@ -1,0 +1,72 @@
+{
+  "source_checks": [
+    {
+      "openalex_id": "https://openalex.org/W4224924179",
+      "title": "Deep Learning for Medical Image Registration: A Comprehensive Review",
+      "year": 2022,
+      "cited_by_count": 68,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W2793705991",
+      "title": "Learning Rigid Image Registration - Utilizing Convolutional Neural Networks for Medical Image Registration",
+      "year": 2018,
+      "cited_by_count": 75,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W2115167851",
+      "title": "Deformable Medical Image Registration: A Survey",
+      "year": 2013,
+      "cited_by_count": 1966,
+      "usable": false,
+      "issues": [
+        "not relevant: The abstract surveys deformable registration methods but does not specifically address the role of deep learning."
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W3013056581",
+      "title": "Deep learning in medical image registration: a review",
+      "year": 2020,
+      "cited_by_count": 812,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W3113028252",
+      "title": "Deep learning in medical image registration",
+      "year": 2020,
+      "cited_by_count": 173,
+      "usable": true,
+      "issues": []
+    },
+    {
+      "openalex_id": "https://openalex.org/W3006040295",
+      "title": "Unsupervised Bidirectional Cross-Modality Adaptation via Deeply Synergistic Image and Feature Alignment for Medical Image Segmentation",
+      "year": 2020,
+      "cited_by_count": 509,
+      "usable": true,
+      "issues": []
+    }
+  ],
+  "usable_ids": [
+    "https://openalex.org/W4224924179",
+    "https://openalex.org/W2793705991",
+    "https://openalex.org/W3013056581",
+    "https://openalex.org/W3113028252",
+    "https://openalex.org/W3006040295"
+  ],
+  "common_themes": [
+    "Deep Learning (DL) methods in medical image registration",
+    "Use of Convolutional Neural Networks (CNNs) for registration",
+    "Categorization and classification of DL-based registration methods",
+    "Comparison and analysis of performance metrics (e. e. outliers, mean errors)",
+    "Discussion of supervised, unsupervised, and generative/iterative registration approaches"
+  ],
+  "research_gaps": [
+    "The absence of a training dataset with known transformations"
+  ],
+  "contradictions": []
+}
