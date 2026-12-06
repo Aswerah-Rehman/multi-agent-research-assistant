@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import streamlit as st
 
 from agents.writer import run_writer
+from tools.pdf_export import markdown_to_pdf
 from workflow.research_graph import stream_pipeline
 
 st.set_page_config(page_title="Research Assistant", page_icon="🔬", layout="wide")
@@ -145,10 +146,28 @@ if state and "review" in state:
                         state["topic"], state["analyses"], state["papers"], approved
                     )
         report = st.session_state.get("report")
-        if report:
+        if isinstance(report, str) and report:
             st.markdown(report)
+
             st.download_button(
-                "⬇️ Download Markdown", report, file_name="report.md", mime="text/markdown"
+                "⬇️ Download Markdown",
+                report,
+                file_name="report.md",
+                mime="text/markdown",
             )
+
+            try:
+                pdf_file = markdown_to_pdf(report)
+
+                st.download_button(
+                    "⬇️ Download PDF",
+                    data=pdf_file,
+                    file_name="report.pdf",
+                    mime="application/pdf",
+                )
+
+            except Exception as e:
+                st.error(f"PDF generation failed: {e}")
+
         else:
             st.info("Approve your sources, then click Generate report.")
