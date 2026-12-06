@@ -137,13 +137,3 @@ Python · LangGraph · Pydantic · OpenAlex API · Streamlit · Ollama / OpenAI-
 | Source review | Final report |
 |---|---|
 | ![Sources](docs/screenshots/sources.png) | ![Report](docs/screenshots/report.png) |
-
-## Screenshots
-
-| Home | Agents working |
-|---|---|
-| ![Home](docs/screenshots/home.png) | ![Progress](docs/screenshots/progress.png) |
-
-| Source review | Final report |
-|---|---|
-| ![Sources](docs/screenshots/sources.png) | ![Report](docs/screenshots/report.png) |
