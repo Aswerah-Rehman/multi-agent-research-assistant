@@ -1,0 +1,168 @@
+[
+  {
+    "openalex_id": "https://openalex.org/W2918257301",
+    "title": "Deep learning in medical image registration: a survey",
+    "authors": [
+      "Grant Haskins",
+      "Uwe Kr\u00fcger",
+      "Pingkun Yan"
+    ],
+    "year": 2020,
+    "doi": "https://doi.org/10.1007/s00138-020-01060-x",
+    "url": "https://doi.org/10.1007/s00138-020-01060-x",
+    "cited_by_count": 865,
+    "abstract": null
+  },
+  {
+    "openalex_id": "https://openalex.org/W3013056581",
+    "title": "Deep learning in medical image registration: a review",
+    "authors": [
+      "Yabo Fu",
+      "Yang Lei",
+      "Tonghe Wang",
+      "Walter John Curran",
+      "Tian Liu",
+      "Xiaofeng Yang"
+    ],
+    "year": 2020,
+    "doi": "https://doi.org/10.1088/1361-6560/ab843e",
+    "url": "https://doi.org/10.1088/1361-6560/ab843e",
+    "cited_by_count": 812,
+    "abstract": "This paper presents a review of deep learning (DL)-based medical image registration methods. We summarized the latest developments and applications of DL-based registration methods in the medical field. These methods were classified into seven categories according to their methods, functions and popularity. A detailed review of each category was presented, highlighting important contributions and identifying specific challenges. A short assessment was presented following the detailed review of each category to summarize its achievements and future potential. We provided a comprehensive comparison among DL-based methods for lung and brain registration using benchmark datasets. Lastly, we analyzed the statistics of all the cited works from various aspects, revealing the popularity and future trend of DL-based medical image registration."
+  },
+  {
+    "openalex_id": "https://openalex.org/W3113028252",
+    "title": "Deep learning in medical image registration",
+    "authors": [
+      "Xiang Chen",
+      "Andres Diaz\u2010Pinto",
+      "Nishant Ravikumar",
+      "Alejandro Federico Frangi"
+    ],
+    "year": 2020,
+    "doi": "https://doi.org/10.1088/2516-1091/abd37c",
+    "url": "https://doi.org/10.1088/2516-1091/abd37c",
+    "cited_by_count": 173,
+    "abstract": "Image registration is a fundamental task in multiple medical image analysis applications. With the advent of deep learning, there have been significant advances in algorithmic performance for various computer vision tasks in recent years, including medical image registration. The last couple of years have seen a dramatic increase in the development of deep learning-based medical image registration algorithms. Consequently, a comprehensive review of the current state-of-the-art algorithms in the field is timely, and necessary. This review is aimed at understanding the clinical applications and challenges that drove this innovation, analysing the functionality and limitations of existing approaches, and at providing insights to open challenges and as yet unmet clinical needs that could shape future research directions. To this end, the main contributions of this paper are: (a) discussion of all deep learning-based medical image registration papers published since 2013 with significant methodological and/or functional contributions to the field; (b) analysis of the development and evolution of deep learning-based image registration methods, summarising the current trends and challenges in the domain; and (c) overview of unmet clinical needs and potential directions for future research in deep learning-based medical image registration."
+  },
+  {
+    "openalex_id": "https://openalex.org/W7090409113",
+    "title": "Architectural and Regularization Components in Deep Learning Medical Image Registration: Systematic Ablation Study",
+    "authors": [
+      "Nabira Rashid"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.48550/arxiv.2609.05484",
+    "url": "https://arxiv.org/abs/2609.05484",
+    "cited_by_count": 0,
+    "abstract": "Deep learning registration methods routinely stack two kinds of enhancement on a base network: architectural additions such as affine pre-alignment stages, and training-objective additions such as regularization losses. Papers tend to adopt both at once, so it is unclear which is doing the work. I ran a controlled ablation to separate them. Using the OASIS brain MRI dataset (394 training subjects, 20 test subjects), I trained four variants of the same registration pipeline: a baseline 3D U-Net with basic similarity losses, the same U-Net with a full regularization suite, an affine-plus-deformable architecture with basic losses, and the affine architecture with the full suite. I evaluated registration accuracy (MSE, NCC, SSIM), deformation quality (Jacobian determinant preservation, displacement statistics, an anatomical plausibility score), and computational cost. Regularization alone accounted for most of the gain: a 21.3% relative gain on the MSE-improvement metric (1.78% to 2.16%, P<.001) and a 21.8% relative gain in NCC improvement, while cutting maximum deformation from 53.1 to 0.51 units, a 99.0% reduction, at essentially no computational cost (-0.06% inference time). The combined model produced the largest accuracy gain, 25.8% (1.78% to 2.24%), and raised anatomical plausibility from 0.596 to 0.930, at a moderate +9.8% inference-time cost. Gradient correlation rose from 0.742 at baseline to 0.980 for the fully enhanced model. All enhanced variants reached sub-voxel accuracy under plausible deformation constraints. Regularization losses are the primary driver in this setting, delivering the accuracy gains and almost all of the deformation control for free at inference time, while the affine architecture adds a smaller complementary benefit at acceptable cost. The 99% reduction in unrealistic deformations addresses a known barrier to clinical deployment."
+  },
+  {
+    "openalex_id": "https://openalex.org/W7128188802",
+    "title": "Architectural and Regularization Components in Deep Learning Medical Image Registration: Systematic Ablation Study (Preprint)",
+    "authors": [
+      "Nabira Rashid"
+    ],
+    "year": 2025,
+    "doi": "https://doi.org/10.2196/preprints.84519",
+    "url": "https://doi.org/10.2196/preprints.84519",
+    "cited_by_count": 0,
+    "abstract": "UNSTRUCTURED Deep learning-based medical image registration methods increasingly incorporate both architectural enhancements (affine transformations) and training objective improvements (regularization losses), yet their individual and combined contributions remain poorly understood. To quantify the individual and synergistic effects of affine components versus regularization losses on deformable medical image registration performance through systematic ablation analysis, we conducted a controlled ablation study using the OASIS brain MRI dataset comparing four model variants: baseline 3D U-Net with basic similarity losses, regularization-enhanced U-Net, affine-enhanced U-Net with basic losses, and fully enhanced model combining both components. Primary outcomes included registration accuracy metrics (mean squared error [MSE], normalized cross-correlation [NCC], structural similarity index [SSIM]), enhanced deformation quality analysis including Jacobian determinant preservation and anatomical plausibility scoring, and computational efficiency measures. Regularization enhancement alone achieved substantial performance improvements: 21.3% relative improvement in MSE (1.78% \u2192 2.16%, P<.05) and 21.8% improvement in NCC (0.0555 \u2192 0.0676), while dramatically reducing maximum deformation from 53.1 to 0.51 units (99.0% reduction) with negligible computational overhead (-0.06% inference time). Combined approaches achieved optimal performance with 25.8% relative MSE improvement (1.78% \u2192 2.24%) and enhanced anatomical plausibility scores (0.596 \u2192 0.930), at moderate computational cost (+9.8% inference time). Enhanced gradient correlation analysis revealed substantial improvements in structural preservation (0.742 \u2192 0.980 for fully enhanced model). All enhanced variants achieved sub-voxel registration accuracy with anatomically plausible deformation constraints. Regularization losses provide the primary driver of performance improvements in medical image registration, offering both accuracy gains and dramatic deformation control enhancement with maintained computational efficiency. Architectural enhancements provide complementary benefits at acceptable computational cost. The dramatic improvement in deformation control (99% reduction in unrealistic deformations) addresses critical clinical deployment concerns while achieving superior registration accuracy."
+  },
+  {
+    "openalex_id": "https://openalex.org/W4224924179",
+    "title": "Deep Learning for Medical Image Registration: A Comprehensive Review",
+    "authors": [
+      "Subrato Bharati",
+      "Md. Rubaiyat Hossain Mondal",
+      "Prajoy Podder",
+      "V. B. Surya Prasath"
+    ],
+    "year": 2022,
+    "doi": "https://doi.org/10.48550/arxiv.2204.11341",
+    "url": "http://arxiv.org/abs/2204.11341",
+    "cited_by_count": 68,
+    "abstract": "Image registration is a critical component in the applications of various medical image analyses. In recent years, there has been a tremendous surge in the development of deep learning (DL)-based medical image registration models. This paper provides a comprehensive review of medical image registration. Firstly, a discussion is provided for supervised registration categories, for example, fully supervised, dual supervised, and weakly supervised registration. Next, similarity-based as well as generative adversarial network (GAN)-based registration are presented as part of unsupervised registration. Deep iterative registration is then described with emphasis on deep similarity-based and reinforcement learning-based registration. Moreover, the application areas of medical image registration are reviewed. This review focuses on monomodal and multimodal registration and associated imaging, for instance, X-ray, CT scan, ultrasound, and MRI. The existing challenges are highlighted in this review, where it is shown that a major challenge is the absence of a training dataset with known transformations. Finally, a discussion is provided on the promising future research areas in the field of DL-based medical image registration."
+  },
+  {
+    "openalex_id": "https://openalex.org/W4311708135",
+    "title": "A review of deep learning-based deformable medical image registration",
+    "authors": [
+      "Jing Zou",
+      "Bingchen Gao",
+      "Youyi Song",
+      "Jing Qin"
+    ],
+    "year": 2022,
+    "doi": "https://doi.org/10.3389/fonc.2022.1047215",
+    "url": "https://doi.org/10.3389/fonc.2022.1047215",
+    "cited_by_count": 131,
+    "abstract": "The alignment of images through deformable image registration is vital to clinical applications (e.g., atlas creation, image fusion, and tumor targeting in image-guided navigation systems) and is still a challenging problem. Recent progress in the field of deep learning has significantly advanced the performance of medical image registration. In this review, we present a comprehensive survey on deep learning-based deformable medical image registration methods. These methods are classified into five categories: Deep Iterative Methods, Supervised Methods, Unsupervised Methods, Weakly Supervised Methods, and Latest Methods. A detailed review of each category is provided with discussions about contributions, tasks, and inadequacies. We also provide statistical analysis for the selected papers from the point of view of image modality, the region of interest (ROI), evaluation metrics, and method categories. In addition, we summarize 33 publicly available datasets that are used for benchmarking the registration algorithms. Finally, the remaining challenges, future directions, and potential trends are discussed in our review."
+  },
+  {
+    "openalex_id": "https://openalex.org/W4404212754",
+    "title": "A survey on deep learning in medical image registration: New technologies, uncertainty, evaluation metrics, and beyond",
+    "authors": [
+      "Junyu Chen",
+      "Yihao Liu",
+      "Shuwen Wei",
+      "Zhangxing Bian",
+      "Shalini Subramanian",
+      "Aaron Carass",
+      "Jerry L. Prince",
+      "Yong Du"
+    ],
+    "year": 2024,
+    "doi": "https://doi.org/10.1016/j.media.2024.103385",
+    "url": "https://doi.org/10.1016/j.media.2024.103385",
+    "cited_by_count": 286,
+    "abstract": null
+  },
+  {
+    "openalex_id": "https://openalex.org/W3097966505",
+    "title": "DeepReg: a deep learning toolkit for medical image registration",
+    "authors": [
+      "Yunguan Fu",
+      "Nina Monta\u00f1a-Brown",
+      "Shaheer Ullah Saeed",
+      "Adri\u00e0 Casamitjana",
+      "Zachary M. C. Baum",
+      "R\u00e9mi Delaunay",
+      "Qianye Yang",
+      "Alexander Grimwood",
+      "Zhe Min",
+      "Stefano B. Blumberg",
+      "Juan Eugenio Iglesias",
+      "Dean C. Barratt",
+      "Ester Bonmati",
+      "Daniel C. Alexander",
+      "Matthew J. Clarkson",
+      "Tom K. Vercauteren",
+      "Yipeng Hu"
+    ],
+    "year": 2020,
+    "doi": "https://doi.org/10.21105/joss.02705",
+    "url": "https://doi.org/10.21105/joss.02705",
+    "cited_by_count": 61,
+    "abstract": "DeepReg (https://github.com/DeepRegNet/DeepReg) is a community-supported open-source toolkit for research and education in medical image registration using deep learning."
+  },
+  {
+    "openalex_id": "https://openalex.org/W3186742534",
+    "title": "A review of deep learning-based three-dimensional medical image registration methods",
+    "authors": [
+      "Haonan Xiao",
+      "Xinzhi Teng",
+      "Chenyang Liu",
+      "Li Tian",
+      "Ge Ren",
+      "Ruijie Yang",
+      "Dinggang G. Shen",
+      "Jing Cai"
+    ],
+    "year": 2021,
+    "doi": "https://doi.org/10.21037/qims-21-175",
+    "url": "https://doi.org/10.21037/qims-21-175",
+    "cited_by_count": 88,
+    "abstract": "Medical image registration is a vital component of many medical procedures, such as image-guided radiotherapy (IGRT), as it allows for more accurate dose-delivery and better management of side effects. Recently, the successful implementation of deep learning (DL) in various fields has prompted many research groups to apply DL to three-dimensional (3D) medical image registration. Several of these efforts have led to promising results. This review summarized the progress made in DL-based 3D image registration over the past 5 years and identify existing challenges and potential avenues for further research. The collected studies were statistically analyzed based on the region of interest (ROI), image modality, supervision method, and registration evaluation metrics. The studies were classified into three categories: deep iterative registration, supervised registration, and unsupervised registration. The studies are thoroughly reviewed and their unique contributions are highlighted. A summary is presented following a review of each category of study, discussing its advantages, challenges, and trends. Finally, the common challenges for all categories are discussed, and potential future research topics are identified."
+  }
+]
