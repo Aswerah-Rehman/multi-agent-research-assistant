@@ -1,4 +1,4 @@
-from typing import TypedDict
+from typing import TypedDict, cast
 
 from langgraph.graph import END, START, StateGraph
 
@@ -63,7 +63,8 @@ def route_after_review(state: ResearchState) -> str:
 
 
 def build_graph():
-    graph = StateGraph(ResearchState)
+    # TypedDict works at runtime, but strict type checkers flag LangGraph's TypedDictLike protocol
+    graph = StateGraph(ResearchState)  # type: ignore
     graph.add_node("researcher", researcher_node)
     graph.add_node("analyst", analyst_node)
     graph.add_node("reviewer", reviewer_node)
@@ -84,4 +85,4 @@ def run_pipeline(topic: str) -> ResearchState:
         "tried_queries": [],
         "attempts": 0,
     }
-    return app.invoke(initial)
+    return cast(ResearchState, app.invoke(initial))
