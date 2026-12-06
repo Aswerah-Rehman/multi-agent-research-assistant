@@ -127,3 +127,23 @@ The 18 tests use fake LLM responses, so they are fast and need no model or inter
 ## Tech stack
 
 Python · LangGraph · Pydantic · OpenAlex API · Streamlit · Ollama / OpenAI-compatible LLMs · fpdf2 · Pytest
+
+## Screenshots
+
+| Home | Agents working |
+|---|---|
+| ![Home](docs/screenshots/home.png) | ![Progress](docs/screenshots/progress.png) |
+
+| Source review | Final report |
+|---|---|
+| ![Sources](docs/screenshots/sources.png) | ![Report](docs/screenshots/report.png) |
+
+## Screenshots
+
+| Home | Agents working |
+|---|---|
+| ![Home](docs/screenshots/home.png) | ![Progress](docs/screenshots/progress.png) |
+
+| Source review | Final report |
+|---|---|
+| ![Sources](docs/screenshots/sources.png) | ![Report](docs/screenshots/report.png) |
