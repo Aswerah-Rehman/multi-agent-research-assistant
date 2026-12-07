@@ -47,7 +47,9 @@ agents/      researcher.py, analyst.py, reviewer.py, writer.py
 tools/       paper_search.py (OpenAlex), llm.py (structured LLM calls), pdf_export.py
 workflow/    research_graph.py (LangGraph workflow)
 models/      schemas.py (Pydantic models)
-app/         streamlit_app.py
+api/         server.py (FastAPI backend)
+web/         index.html, style.css, app.js (frontend)
+app/         streamlit_app.py (alternative interface)
 tests/       unit and workflow tests
 data/examples/   example outputs
 ```
@@ -87,14 +89,19 @@ Set `LLM_BASE_URL`, `LLM_API_KEY` and `LLM_MODEL` for your provider. No code cha
 ## Usage
 
 ```bash
-streamlit run app/streamlit_app.py
+uvicorn api.server:app --port 8000
 ```
 
-1. Enter a research topic and click **Run research**
-2. Review the sources, and untick any you don't trust
-3. Click **Generate report**, then download it as Markdown or PDF
+Open **http://127.0.0.1:8000** in your browser (and make sure Ollama is running).
+
+1. Enter a research topic, or click an example, and press **Run research**
+2. Watch the four agents work, one card at a time
+3. In the **Sources** tab, untick any source you don't trust
+4. Click **Generate report**, then download it as Markdown or PDF
 
 Example topic: *The role of deep learning in medical image registration*. See [`data/examples/`](data/examples/) for a full example run.
+
+An alternative Streamlit interface is also included: `streamlit run app/streamlit_app.py`.
 
 ## Tests
 
@@ -126,7 +133,7 @@ The 18 tests use fake LLM responses, so they are fast and need no model or inter
 
 ## Tech stack
 
-Python · LangGraph · Pydantic · OpenAlex API · Streamlit · Ollama / OpenAI-compatible LLMs · fpdf2 · Pytest
+Python · LangGraph · Pydantic · OpenAlex API · FastAPI · HTML/CSS/JavaScript · Streamlit · Ollama / OpenAI-compatible LLMs · fpdf2 · Pytest
 
 ## Screenshots
 
